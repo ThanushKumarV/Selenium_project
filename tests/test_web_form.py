@@ -7,7 +7,7 @@ def test_web_form(setup):
     form = WebFormPage(driver)
 
     form.open_page()
-    form.enter_text("Thanush Kumar")
+    form.enter_text("Thanush Kumar Vusa")
     form.enter_password("Thanush")
     form.enter_textarea("Thanush Kumar Vusa")
     form.select_dropdown("Two")
